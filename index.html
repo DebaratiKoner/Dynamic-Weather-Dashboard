@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dynamic Weather Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <h1>Weather Dashboard</h1>
+      <form id="search-form" aria-label="Search city">
+        <input id="search-input" type="search" placeholder="Search city (e.g., London)" />
+        <button type="submit">Search</button>
+      </form>
+      <div class="controls">
+        <button id="unit-toggle" aria-pressed="false">°C</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="message" role="status" aria-live="polite"></section>
+
+      <section id="current-weather" class="card">
+        <!-- Filled by JS -->
+      </section>
+
+      <section id="forecast" class="forecast-grid" aria-label="5 day forecast">
+        <!-- Forecast cards inserted here -->
+      </section>
+    </main>
+
+    <footer>
+      <small>Data from OpenWeatherMap</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
